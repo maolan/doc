@@ -162,7 +162,7 @@ Multi-voice stereo chorus with modulated delay lines. Even voices read from the 
 
 Plugin ID: `rs.maolan.compressor`
 
-Multiband compressor with LR4 crossovers. Peak/RMS sidechain, FabFilter Pro-MB-style Compress/Expand modes with signed Range, lookahead, sidechain boost, and classic/modern topology. Double-click the spectrum display to add bands. Drag crossover lines to move splits. Drag the white gain contour to adjust Gain/Makeup for the band under the cursor; middle-drag it to adjust Range; right-drag it to adjust Threshold. Drag the yellow contour to adjust Range directly, or the blue contour to adjust Threshold directly. Negative Range draws below gain and positive Range draws above it.
+Multiband compressor with up to 32 bands and LR4 crossovers. Peak/RMS sidechain, FabFilter Pro-MB-style Compress/Expand modes with signed Range, lookahead, sidechain boost, and classic/modern topology. Double-click the spectrum display to add bands. Drag crossover lines to move splits. Drag the white gain contour to adjust Gain/Makeup for the band under the cursor; middle-drag it to adjust Range; right-drag it to adjust Threshold. Drag the yellow contour to adjust Range directly, or the blue contour to adjust Threshold directly. Negative Range draws below gain and positive Range draws above it.
 
 Enable **External** in the Sidechain section to add auxiliary detector inputs (`sc` in mono or `sc_l`/`sc_r` in stereo). The auxiliary signal drives compression while the main input remains the audible signal. If the auxiliary buffers are unavailable, the compressor falls back to its main input.
 
@@ -405,7 +405,7 @@ the Character section (or to the output when Character is off as well).
 
 Plugin ID: `rs.maolan.transient`
 
-Dynamic multiband transient processor with one to four bands. Double-click the spectrum display to add a band, and drag the vertical crossover markers to adjust the bandwidths. Click either the Range or Sensitivity contour to select a band, or drag the contour vertically to adjust its value; the selected band's On/Off, Range (−90 to +20 dB, default −6 dB), and Sensitivity (−90 to +20 dB) controls appear below the display. Turning a band off bypasses only its transient processing without muting its audio.
+Dynamic multiband transient processor with one to 32 bands. Double-click the spectrum display to add a band, and drag the vertical crossover markers to adjust the bandwidths. Click either the Range or Sensitivity contour to select a band, or drag the contour vertically to adjust its value; the selected band's On/Off, Range (−90 to +20 dB, default −6 dB), and Sensitivity (−90 to +20 dB) controls appear below the display. Turning a band off bypasses only its transient processing without muting its audio.
 
 The Master section provides global Range and Sensitivity offsets, Duration and Release, and output Volume (−18 to +18 dB). Detection is linked between left and right channels, while the LR4 crossovers preserve mono/stereo audio summing when processing is neutral.
 
