@@ -31,13 +31,14 @@
 - `S`: Toggle the Shortcuts pane
 - `M`: Toggle the Modulators pane
 - `C`: Toggle the Clips pane
+- `G`: Toggle the Groove pane (select one clip to edit its groove)
 - `X`: Toggle the cut indicator (a vertical guide line showing where a cut would land; only visible in workspace view)
 - `N`: Create a marker at the playhead
 - `B`: Toggle bypass for the selected plugin
 - `Shift+C`: Close the track's inner connections view or MIDI editor
 - `1`: Switch to Workspace view
 - `2`: Switch to Connections view
-- `3`: Switch to Mixer view
+- `3`: Open the Mixer view, which is the [MixOSC interface](./mixosc.md)
 - `4`: Switch to Session view
 
 ### Transport
@@ -101,7 +102,7 @@
 - `Drag clip fade handles`: Resize fade-in/fade-out
 - `Middle click clip`: Split clip at current cursor/snap position
 - `Double click MIDI clip`: Open MIDI piano roll
-- `Double click audio clip`: Open per-clip plugin graph on supported Unix builds
+- `Double click audio clip`: Open the embedded audio editor
 - `Right click clip`: Open clip context menu
   - Clip actions such as group/ungroup, rename, take-lane controls, mute/unmute, pitch correction, fade toggle, and audio stretch actions for audio clips
 

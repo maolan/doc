@@ -23,7 +23,7 @@ different output path is chosen.
 
 ## Audio formats
 
-The open dialog supports WAV, FLAC, MP3, Ogg/Vorbis, and M4A/AAC/ALAC files.
+The open dialog supports WAV, FLAC, MP3, Ogg FLAC, Ogg/Vorbis, and M4A/AAC files.
 Export supports WAV, FLAC, Ogg FLAC, and MP3. Unsupported output extensions
 are rejected. Available format details and options may vary by export format.
 

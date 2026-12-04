@@ -2,8 +2,7 @@
 
 The complete Maolan in-house plugin collection. Built in Rust as CLAP plugins with Iced-based GUIs in the TokyoNight theme.
 
-- 25 exported variants
-- 24 distinct products
+- 27 plugins
 - Iced TokyoNight GUI
 - BSD-2 license
 
@@ -265,6 +264,18 @@ Stereo-linked downward expander and noise gate. The expansion ratio and range al
 
 External Sidechain adds two auxiliary mono inputs (`sc_l` and `sc_r`) and asks the host to rescan audio ports. If valid external buffers are unavailable, the gate safely uses its main input as the detector. Monitor replaces the main output with the filtered detector signal. The plugin introduces no lookahead or latency.
 
+### Invert
+
+Plugin ID: `rs.maolan.invert`
+
+Mono or stereo polarity inversion. In stereo mode, Left and Right can be inverted independently or together. In mono mode, the single channel uses the Left setting.
+
+### Lag
+
+Plugin ID: `rs.maolan.lag`
+
+Mono or stereo latency adjustment from 0 to 65,536 samples per channel, with Samples and Milliseconds display units. Milliseconds are converted using the current sample rate. Stereo channels have independent delays by default. Enable **Link** to apply the Left setting to both channels; moving either linked control updates both settings. The plugin reports the longer active channel delay to the host for latency compensation.
+
 ### Limiter
 
 ![Limiter GUI](images/effects/limiter.png)
@@ -392,22 +403,11 @@ the Character section (or to the output when Character is off as well).
 
 ### Transient
 
-![Transient GUI](images/effects/transient.png)
-
 Plugin ID: `rs.maolan.transient`
 
-Mono or stereo transient shaper with linked stereo detection. Fast and slow envelope followers distinguish attacks from decay, allowing independent attack and sustain adjustment without changing the dry signal when both gains are zero.
+Dynamic multiband transient processor with one to four bands. Double-click the spectrum display to add a band, and drag the vertical crossover markers to adjust the bandwidths. Click either the Range or Sensitivity contour to select a band, or drag the contour vertically to adjust its value; the selected band's On/Off, Range (−90 to +20 dB, default −6 dB), and Sensitivity (−90 to +20 dB) controls appear below the display. Turning a band off bypasses only its transient processing without muting its audio.
 
-**Parameters**
-
-| Parameter | Range | Default | Description |
-|-----------|-------|---------|-------------|
-| Attack | −24 ... 24 dB | 0 dB | Gain applied to rising transients |
-| Sustain | −24 ... 24 dB | 0 dB | Gain applied to decaying audio |
-| Attack Time | 0.1 ... 20 ms | 1 ms | Fast detector response |
-| Release Time | 10 ... 1000 ms | 100 ms | Slow detector response |
-| Dry/Wet | 0 ... 100% | 100% | Original/processed mix |
-| Output Gain | −24 ... 24 dB | 0 dB | Output level |
+The Master section provides global Range and Sensitivity offsets, Duration and Release, and output Volume (−18 to +18 dB). Detection is linked between left and right channels, while the LR4 crossovers preserve mono/stereo audio summing when processing is neutral.
 
 ### Tuner
 
