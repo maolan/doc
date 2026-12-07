@@ -10,7 +10,7 @@ On macOS, use Cmd instead of Ctrl for command shortcuts. Secondary click is avai
 
 ## Presets
 
-Every plugin except the VU meter has a preset bar at the top of its window. Type a
+Every plugin except Volume has a preset bar at the top of its window. Type a
 name and press **Save** to store the current settings, or pick a saved preset from
 the list and press **Load** to recall it. **Delete** removes the selected preset.
 
@@ -27,7 +27,18 @@ NAM model and impulse response paths.
 
 Plugin ID: `rs.maolan.drums`
 
-Drum sampler CLAP plugin inspired by DrumGizmo. Async kit loading, MIDI triggering, velocity mapping, round-robin, humanization, per-output balancing, and built-in limiter. 16 mono outputs (Kick L/R, Snare L/R, HiHat L/R, Toms L/R, Ride L/R, Crash L/R, China/Splash L/R, Ambience L/R).
+Drum sampler CLAP plugin inspired by DrumGizmo. Async kit loading, MIDI triggering, velocity mapping, round-robin, humanization, per-output balancing, and built-in limiter.
+
+Drums exposes eight stereo outputs (16 mono channels) in this order:
+
+1. **Kick** — channels 1–2
+2. **Snare** — channels 3–4
+3. **HiHat** — channels 5–6
+4. **Toms** — channels 7–8; all toms are combined
+5. **Ride** — channels 9–10
+6. **Crash** — channels 11–12
+7. **China/Splash** — channels 13–14
+8. **Ambience** — channels 15–16
 
 ### Kick
 
@@ -424,13 +435,21 @@ Monophonic pitch tuner using the YIN algorithm. Adjustable reference pitch and c
 | Reference Hz | 420.0 ... 460.0 | 440.0 | Tuning reference frequency |
 | Clarity Threshold | 0.0 ... 1.0 | 0.7 | Minimum clarity for pitch detection |
 
-### VU
+### Volume
 
-![VU GUI](images/effects/vu.png)
+![Volume GUI](images/effects/volume.png)
 
-Plugin ID: `rs.maolan.vumeter`
+Plugin ID: `rs.maolan.volume`
 
-Stereo VU meter for diagnostics. Two audio inputs (Left/Right) with ballistics-style VU displays and no parameters. Use it to monitor signal levels on any channel.
+Stereo volume control with input and output meters for monitoring signal levels.
+
+**Parameters**
+
+| Parameter | Range | Default | Description |
+|-----------|-------|---------|-------------|
+| Volume | −60.0 ... 12.0 dB | 0.0 dB | Output level |
+| Pan | −1.0 ... 1.0 | 0.0 | Stereo pan |
+| Channels | Mono, Stereo | Stereo | Channel configuration |
 
 ### Vocoder
 
