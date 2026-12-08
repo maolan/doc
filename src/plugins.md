@@ -27,18 +27,21 @@ NAM model and impulse response paths.
 
 Plugin ID: `rs.maolan.drums`
 
-Drum sampler CLAP plugin inspired by DrumGizmo. Async kit loading, MIDI triggering, velocity mapping, round-robin, humanization, per-output balancing, and built-in limiter.
+Drum sampler CLAP plugin inspired by DrumGizmo. Async kit loading, MIDI triggering, velocity mapping, round-robin, humanization, stereo-output balancing, and built-in limiter.
 
-Drums exposes eight stereo outputs (16 mono channels) in this order:
+Drums exposes nine stereo outputs and two mono outputs (20 mono channels) in this order:
 
-1. **Kick** — channels 1–2
-2. **Snare** — channels 3–4
-3. **HiHat** — channels 5–6
-4. **Toms** — channels 7–8; all toms are combined
-5. **Ride** — channels 9–10
-6. **Crash** — channels 11–12
-7. **China/Splash** — channels 13–14
-8. **Ambience** — channels 15–16
+1. **Kick** — stereo, channels 1–2
+2. **Snare** — stereo, channels 3–4
+3. **HiHat** — stereo, channels 5–6
+4. **Toms** — stereo, channels 7–8; all toms are combined
+5. **Ride** — stereo, channels 9–10
+6. **Crash** — stereo, channels 11–12
+7. **China/Splash** — stereo, channels 13–14
+8. **Ambience** — stereo, channels 15–16; ambience and room microphones
+9. **Overhead** — stereo, channels 17–18
+10. **Kick Trigger** — mono, channel 19; shared by the Aasimonster Alesis DM5 and Muldjord DDrum kick trigger signals
+11. **Snare Trigger** — mono, channel 20; the Aasimonster snare trigger
 
 ### Kick
 
